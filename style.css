@@ -1,0 +1,268 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  width: 100%;
+  height: 115vh;
+  background: url('pexels-k3ithvision-14225335.jpg');
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 115vh;
+  background: rgb(0, 0, 0, 0.16);
+  backdrop-filter: blur(10px);
+}
+
+
+.container .main-box {
+  width: 100%;
+  max-width: 350px;
+  /* min-height: 400px; */
+  z-index: 1;
+  position: relative;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.39);
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.input-box .search-input {
+  width: 100%;
+  height: 40px;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-size: 15px;
+  border-radius: 20px;
+  background: transparent;
+  border: 3px solid transparent;
+  outline: none;
+  color: white;
+  transition: 0.25s border;
+  box-shadow: 0 0 10px 0 rgb(0, 0, 0, 0.3);
+}
+
+.input-box .search-btn {
+  height: 40px;
+  font-size: 20px;
+  width: 50px;
+  border-radius: 20px;
+  border: 3px solid transparent;
+  outline: none;
+  margin-left: 10px;
+  color: white;
+  box-shadow: 0 0 10px 0 rgb(0, 0, 0, 0.3);
+  background: transparent;
+}
+
+.input-box .search-input:focus {
+  border: 1px solid rgb(112, 112, 112);
+}
+
+.input-box .search-input::placeholder {
+  color: white;
+}
+
+.search-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 15%;
+}
+
+.search-img img {
+  width: 100px;
+  height: 100px;
+}
+
+.search-content {
+  margin-top: 10%;
+  text-align: center;
+  padding: 0 6%;
+}
+
+.search-content h2,
+p {
+  color: white;
+  margin-bottom: 5px;
+}
+
+
+/* Weather infoormations */
+
+.city-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10%;
+}
+
+.city-box .icon {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.city-box .icon .fa-location-dot {
+  color: white;
+  margin-right: 10px;
+  margin-top: -6px;
+  font-size: 20px;
+}
+
+.weather-detail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 5%;
+  padding-right: 3%;
+}
+
+.weather-detail .image {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.weather-detail .image .weather-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.35));
+}
+
+.weather-detail .image .weather-img {
+  width: 100%;
+  height: 100%;
+}
+
+.weather-summary .centigrade {
+  color: white;
+  font-size: 25px;
+}
+
+.weather-summary .weather-situation {
+  font-size: 20px;
+  margin-top: 5px;
+}
+
+.weather-detail .image {
+  flex-basis: 35%;
+}
+
+.weather-detail .weather-summary {
+  flex-basis: 46%;
+  text-align: right;
+}
+
+.weather-chances {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 5%;
+}
+
+.weather-chances .humidity-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.weather-chances .wind-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.weather-chances .fa-solid {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 30px;
+}
+
+.incoming-weather-chances {
+  display: flex;
+  margin-bottom: 20px;
+  overflow-x: scroll;
+  gap: 10px;
+  margin-top: 10%;
+}
+
+.incoming-weather-chances::-webkit-scrollbar {
+  height: 8px;
+}
+
+.incoming-weather-chances::-webkit-scrollbar-track {
+  background: rgb(0, 0, 0, 0.1);
+  border-radius: 99px;
+}
+
+.incoming-weather-chances::-webkit-scrollbar-thumb {
+  background: rgb(0, 0, 0, 0.15);
+  border-radius: 99px;
+}
+
+.incoming-weather-chances .box {
+  min-width: 90px;
+  min-height: 30px;
+  background-color: rgb(255, 255, 255, 0.2);
+  padding: 5px 5px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  border-radius: 15px;
+  transition: 0.5s background;
+}
+
+.incoming-weather-chances .box:hover {
+  background: rgb(255, 255, 255, 0.10);
+}
+
+.box .date-detail,
+.centi-2 {
+  color: white;
+}
+
+.box img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.incoming-weather-chances .box .date-detail {
+  font-size: 13px;
+  text-align: center;
+}
+
+/* end of the code ❣ */

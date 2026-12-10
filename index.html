@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- font awesome link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="main-box">
+            <div class="main-search-section">
+                <div class="search-section">
+                    <div class="input-box">
+                        <input class="search-input" type="text" placeholder="Search City" />
+                        <button class="search-btn">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+                    <div class="weather-info" style="display: none">
+                        <div class="city-box">
+                            <div class="icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <p class="city-name">Peshawar</p>
+                            </div>
+                            <div class="date-info">
+                                <p class="date">Saturaday,5,Dec</p>
+                            </div>
+                        </div>
+                        <div class="weather-detail">
+                            <div class="image">
+                                <img class="weather-img" src="" alt="" />
+                            </div>
+                            <div class="weather-summary">
+                                <h3 class="centigrade">29 °C</h3>
+                                <p class="weather-situation">Clouds</p>
+                            </div>
+                        </div>
+                        <div class="weather-chances">
+                            <div class="humidity-info">
+                                <!-- <i class="fa-solid fa-water"></i> -->
+                                <i class="fa-solid fa-droplet"></i>
+                                <p>Humidity</p>
+                                <p class="percent">77%</p>
+                            </div>
+                            <div class="wind-info">
+                                <!-- <i class="fa-solid fa-water"></i> -->
+                                <i class="fa-solid fa-wind fa-2x"></i>
+                                <p>Wind Speed</p>
+                                <p class="mili-second">3 M/S</p>
+                            </div>
+                        </div>
+                        <div class="incoming-weather-chances">
+                            <div class="box">
+                                <h3 class="date-detail"></h3>
+                                <img class="forecastImg" src="https://openweathermap.org/img/wn/11d@2x.png"
+                                    alt="Thunderstorm" />
+                                <p class="centi-2">29 °C</p>
+                            </div>
+                            <div class="box">
+                                <h3 class="date-detail"></h3>
+                                <img class="forecastImg" src="https://openweathermap.org/img/wn/11d@2x.png"
+                                    alt="Thunderstorm" />
+                                <p class="centi-2">29 °C</p>
+                            </div>
+                            <div class="box">
+                                <h3 class="date-detail"></h3>
+                                <img src="https://openweathermap.org/img/wn/11d@2x.png" alt="Thunderstorm" />
+                                <p class="centi-2">29 °C</p>
+                            </div>
+                            <div class="box">
+                                <h3 class="date-detail"></h3>
+                                <img src="https://openweathermap.org/img/wn/11d@2x.png" alt="Thunderstorm" />
+                                <p class="centi-2">29 °C</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="searching-weather">
+                    <div class="search-img">
+                        <img src="icons8-search-client-80.png" alt="" />
+                    </div>
+
+                    <div class="search-content">
+                        <h2>Search City</h2>
+                        <p>Find out the weather condition of the city</p>
+                    </div>
+                </div>
+                <div class="error" style="display: none">
+                    <div class="not-found search-img">
+                        <img src="./icons8-404-error-64.png" alt="" style="filter: invert(5)" />
+                    </div>
+                    <div class="search-content">
+                        <h2>City Not Found</h2>
+                        <p>Please enter a valid city name</p>
+                    </div>
+                </div>
+                <div class="container-2">
+                    <div class="ball">
+                        <div class="inner">
+                            <div class="line"></div>
+                            <div class="line line--two"></div>
+                            <div class="oval"></div>
+                            <div class="oval oval--two"></div>
+                        </div>
+                    </div>
+                    <div class="shadow"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>
